@@ -1,22 +1,22 @@
 {
   "mv3": {
-    "applicationVersion": "161.0",
+    "applicationVersion": "162.0.1",
     "manifestVersion": 3,
     "channel": "release",
     "schemaRepo": "https://github.com/thunderbird/webext-annotated-schemas.git",
     "schemaRef": "release-mv3",
-    "schemaCommit": "fdeaabc873b65fa586e76ec5882b027871e0cceb",
+    "schemaCommit": "1a0284697c7edea091b35f1466d39702c7456b3c",
     "generatorName": "webext-typings-generator",
     "generatorVersion": "0.1.0",
     "namespaceCount": 66
   },
   "mv2": {
-    "applicationVersion": "161.0",
+    "applicationVersion": "162.0.1",
     "manifestVersion": 2,
     "channel": "release",
     "schemaRepo": "https://github.com/thunderbird/webext-annotated-schemas.git",
     "schemaRef": "release-mv2",
-    "schemaCommit": "60fec0da5c7147b47e947680fcb727c910b5034c",
+    "schemaCommit": "6b347ad075370be042f10bd95b89a3ab1aa2ee1a",
     "generatorName": "webext-typings-generator",
     "generatorVersion": "0.1.0",
     "namespaceCount": 68

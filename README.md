@@ -21,7 +21,7 @@ node dist/cli.js --ref release-mv3 --outfile .out/messenger.d.ts --force
 <!-- latest-run:start -->
 ```
 Wrote .out/messenger.d.ts
-  Thunderbird version: 161.0
+  Thunderbird version: 162.0.1
   Manifest version:    3
   Channel:             release
   Namespaces:          66
